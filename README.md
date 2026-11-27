@@ -17,9 +17,6 @@ Data and code for the paper “Direct Ties Spread Frontier Knowledge While Indir
    ```
 Installation completed: November 27, 2026.
 
-## Demo
-Use the demonstration dataset in `data/` with the relevant script in `code/`.
-
 ## Instructions for use
 Run the relevant scripts in `code/` using the data provided in `data/`.
 
